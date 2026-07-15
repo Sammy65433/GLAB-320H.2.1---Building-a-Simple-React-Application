@@ -68,3 +68,52 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+
+# GLAB 320H-2-1 - Building a Simple React Application
+
+A simple React application built for the Per Scholas React Developer curriculum.
+
+## Objective
+
+Practice the basics of React by:
+
+- Creating React components
+- Rendering components inside `App`
+- Passing props to components
+- Using simple inline styling
+
+## Components
+
+This project includes:
+
+- `Header`
+- `Content`
+- `Footer`
+- `App`
+
+## Features
+
+- Multiple reusable `Content` components
+- Props used to change text and color
+- Simple JSX structure inside `App.js`
+
+## Technologies Used
+
+- React
+- JavaScript
+- JSX
+- CSS
+
+## How to Run
+
+```bash
+npx create-react-app simple-react-application
+cd simple-react-application
+npm start
+
+simple-react-application/
+├── src/
+│   └── App.js
+└── package.json
